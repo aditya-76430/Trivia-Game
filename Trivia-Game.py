@@ -30,19 +30,17 @@ def python_trivia_game():
         print(f"{idx + 1}. {question}")   # It prints the question and assign idx start with 1 not 0 and question 
 
         user_answer = input("Your Answer: ").lower().strip()  # User typing answer and converting lower case and remore any space
-        correct_answer = questions[question]
+        correct_answer = questions[question]  # Check the correct answer
         
-        if user_answer == correct_answer.lower():
+        if user_answer == correct_answer.lower():   
             print("Correct!\n")
-            score += 1
+            score += 1   # Give the score 1 for correct answer
             
         else:
-            print(f"Wrong. The correct answer is: {correct_answer}.\n")
+            print(f"Wrong. The correct answer is: {correct_answer}.\n")  # Print the correct answer when user inter wrong answer
         
 
-    print(f"Game Over! Your final score is: {score}/{total_question}")
+    print(f"Game Over! Your final score is: {score}/{total_question}")  # Pritn the total score out of total question
 
 
-
-    
-python_trivia_game()
+python_trivia_game()     # Runs the Game!
